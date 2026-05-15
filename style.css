@@ -1,0 +1,66 @@
+/* Palet Warna Matcha */
+:root {
+    --matcha-dark: #4a6741;
+    --matcha-medium: #7e9c76;
+    --matcha-light: #e8f5e9;
+    --matcha-cream: #f9fbf9;
+    --text-color: #2e3b2a;
+}
+
+body {
+    background-color: var(--matcha-cream);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(126, 156, 118, 0.15);
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid var(--matcha-light);
+}
+
+h2 {
+    color: var(--matcha-dark);
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+p {
+    font-size: 1rem;
+    margin: 0.8rem 0;
+    line-height: 1.6;
+}
+
+b {
+    color: var(--matcha-medium);
+    display: block;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+a {
+    display: block;
+    text-align: center;
+    margin-top: 2rem;
+    padding: 0.8rem;
+    background-color: var(--matcha-dark);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+}
+
+a:hover {
+    background-color: var(--matcha-medium);
+}
